@@ -51,19 +51,6 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
 }
 .brand-lockup { display: flex; align-items: center; text-decoration: none; }
 .brand-lockup img { height: 40px; width: auto; display: block; }
-.call-now {
-  flex: none;
-  text-decoration: none;
-  color: var(--teal);
-  border: 2px solid var(--green);
-  background: #fff;
-  font-weight: 700;
-  font-size: 13px;
-  padding: 8px 14px;
-  border-radius: 8px;
-  white-space: nowrap;
-}
-.call-now:hover { background: #f3faf4; }
 .hero {
   background: linear-gradient(165deg, #102033 0%, #163528 46%, #1f7a3a 78%, #3aa85a 100%);
   color: #fff;
@@ -85,9 +72,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
   color: rgba(255,255,255,.9);
 }
 .powered {
-  margin: 6px 0 0;
-  font-size: 15px;
-  font-weight: 700;
+  margin: 4px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .2px;
   color: #d7f3dc;
 }
 h1, h2, h3, p { margin: 0; }
@@ -480,7 +468,6 @@ body.sticky-on { padding-bottom: 92px; }
 @media (max-width: 700px) {
   .nav { min-height: 58px; }
   .brand-lockup img { height: 32px; }
-  .call-now { font-size: 12px; padding: 7px 10px; }
   .hero { padding: 28px 0 32px; }
   .hero-grid { grid-template-columns: 1fr; gap: 22px; }
   .hero-cta { width: 100%; }
@@ -506,7 +493,6 @@ body.sticky-on { padding-bottom: 92px; }
 }
 
 @media (max-width: 390px) {
-  .call-now { font-size: 11px; padding: 6px 8px; }
   h1 { font-size: 32px; }
 }
 
